@@ -17,7 +17,10 @@ Planting Blueberries and waiting for them to be fully grown will yield more Blue
 Blueberry Bushes can be broken immediately, and require no special tool for breaking them.
 
 ## Harvesting
-When Harvesting a Blueberry Bush it will drop # - # Blueberries for you to consume or plant more of.
+When Harvesting a Blueberry Bush it will drop 2 - 6 Blueberries for you to consume or plant more of, and have a 25% chance to drop an additional 1 - 3 Blueberries.
+
+## Hunger and Saturation
+Blueberries heal 2 Hunger and 0.4 Saturation
 
 ## Growing
 Blueberries grow semi-quickly and unlike Sweet Berries they do not slow or damage the Player.
