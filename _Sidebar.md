@@ -1,4 +1,4 @@
-[Home](https://github.com/The-Atlas-Hub/Foodstuffs/wiki)
+## [Home](https://github.com/The-Atlas-Hub/Foodstuffs/wiki)
 
-Items
-- <sub>[Blueberry](https://github.com/The-Atlas-Hub/Foodstuffs/wiki/Blueberry) </sub>
+## Items
+- [Blueberry](https://github.com/The-Atlas-Hub/Foodstuffs/wiki/Blueberry)
