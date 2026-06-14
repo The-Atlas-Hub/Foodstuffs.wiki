@@ -9,6 +9,7 @@ Every page for an Item will show the following:
 - Item Name
 - Give Command
 - Picture
+- Category/Sub-Category
 - Crafting Recipe (If applicable)
 - Hunger Restored (If applicable)
 - Saturation Restored (If applicable)
