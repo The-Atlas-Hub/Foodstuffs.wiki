@@ -2,7 +2,7 @@
 <sub> function foodstuffs:give/banana </sub>
 
 Bananas are an edible **Food** item first appearing in **Foodstuffs Version 0.3.0**. 
-Bananas can be eaten as is or you can get Shift Right Click to get a Peeled Banana and a Banana Peel.
+Bananas can be eaten as is or you can get Shift Right Click to get a [Peeled Banana](https://github.com/The-Atlas-Hub/Foodstuffs/wiki/Peeled-Banana) and a Banana Peel.
 
 ## Obtaining
 
