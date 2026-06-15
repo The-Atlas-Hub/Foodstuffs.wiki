@@ -2,6 +2,8 @@ Welcome to the **Foodstuffs** wiki!
 
 Here you can find all the information related to and about **Foodstuffs**
 
+This Wiki is currently a WIP I will update it as much as I can when I can
+
 ## Important Information
 This wiki will always be updated with information related to the **latest version** of **Foodstuffs**
 
