@@ -12,7 +12,7 @@ Every page for an Item will show the following:
 - Saturation Restored (If applicable)
 - How to obtain (If applicable)
 
-## Breakdown
+# Breakdown
 
 **Foodstuffs** is my take on fixing the bland, generic, and repetitive food system in Minecraft. **Foodstuffs** is broken down into 3 major categories. Foods, Ingredients, and Meals. 
 
@@ -23,14 +23,14 @@ Every page for an Item will show the following:
 * **Meals** consist of combined Ingredients. They will always give more Hunger and Saturation than typical Foods, but to keep things balanced they take more work to make. Making them ideal for long adventures, but not for typical everyday eating. Some Meals in Minecraft consist of Pumpkin Pie, and Rabbit Stew.
 
 
-## Items
+# Items
 
 * [Banana](https://github.com/The-Atlas-Hub/Foodstuffs/wiki/Banana)
 * [Blueberry](https://github.com/The-Atlas-Hub/Foodstuffs/wiki/Blueberry)
 
 
 
-## Links
+# Links
 https://modrinth.com/datapack/foodstuffs-atlasplays
 
 https://www.planetminecraft.com/data-pack/foodstuffs-6700071/
