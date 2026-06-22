@@ -23,7 +23,10 @@ Every page for an Item will show the following:
 * **Meals** consist of combined Ingredients. They will always give more Hunger and Saturation than typical Foods, but to keep things balanced they take more work to make. Making them ideal for long adventures, but not for typical everyday eating. Some Meals in Minecraft consist of Pumpkin Pie, and Rabbit Stew.
 
 
+## Items
 
+* [Banana](https://github.com/The-Atlas-Hub/Foodstuffs/wiki/Banana)
+* [Blueberry](https://github.com/The-Atlas-Hub/Foodstuffs/wiki/Blueberry)
 
 
 
