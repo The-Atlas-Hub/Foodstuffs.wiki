@@ -1,4 +1,4 @@
-### Navigation
-* [[Home]]
-* [[Getting Started]]
-* [[API Documentation]]
+# Navigation
+## * [[Home]]
+## * [[Getting Started]]
+## * [[API Documentation]]
