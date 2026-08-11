@@ -22,7 +22,7 @@ Every page for an Item will show the following:
 
 * **Meals** consist of combined Ingredients. They will always give more Hunger and Saturation than typical Foods, but to keep things balanced they take more work to make. Making them ideal for long adventures, but not for typical everyday eating. Some Meals in Minecraft consist of Pumpkin Pie, and Rabbit Stew.
 
-* **Snacks** are similar to Meals where they consist of combined ingredients but will be simpler to create, and will prioritize Hunger over Saturation. Snacks will be for eating to quickly restore Hunger so you can heal quicker, but bad for keeping your Saturation full so you'll have to eat more to keep your Hunger Bar full. Some snacks consist of Cookies, Honey Apples, Chocolate Bars
+* **Snacks** are similar to Meals where they consist of combined ingredients but will be simpler to create, and will prioritize Hunger over Saturation. Snacks will be for eating to quickly restore Hunger so you can heal quicker, but bad for keeping your Saturation full so you'll have to eat more to keep your Hunger Bar full. On occasion Snacks might also be Ingredients for Meals. Some snacks consist of Cookies, Honey Apples, Chocolate Bars
 
 # Items
 
